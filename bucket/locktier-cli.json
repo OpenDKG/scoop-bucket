@@ -1,12 +1,12 @@
 {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "description": "Local-first 13-layer endpoint shield, AI agent & MCP guard, and AI Security Gateway CLI",
   "homepage": "https://opendkg.org/locktier/",
   "license": "GPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/OpenDKG/LockTier/releases/download/v1.4.1/locktier-cli-win-x64.zip",
-      "hash": "40d31edba52d6b5f013678d327eb778ee4adfae0cfbc0fa8e83535fd3e0ed0e3"
+      "url": "https://github.com/OpenDKG/LockTier/releases/download/v1.5.0/locktier-cli-win-x64.zip",
+      "hash": "5191a384de3cc78efd462c250dd3033be8f0b5ba0efbcbcf2b1854d720cd3d33"
     }
   },
   "bin": "locktier.exe",
