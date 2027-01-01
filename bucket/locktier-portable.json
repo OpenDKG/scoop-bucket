@@ -1,12 +1,12 @@
 {
-  "version": "1.5.5",
+  "version": "1.5.6",
   "description": "LockTier Desktop & Service portable bundle (Windows x64)",
   "homepage": "https://opendkg.org/locktier/",
   "license": "GPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/OpenDKG/LockTier/releases/download/v1.5.5/LockTier-1.5.5-win-x64.zip",
-      "hash": "4a14396e6d8d522865f11d07f219726b9e229c61f00cd944f479bf707a0b31dc"
+      "url": "https://github.com/OpenDKG/LockTier/releases/download/v1.5.6/LockTier-1.5.6-win-x64.zip",
+      "hash": "8acc981989950a282fcfa89618d7f67940978108332694414958916ab5d452a8"
     }
   },
   "bin": [
